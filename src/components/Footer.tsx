@@ -1,5 +1,4 @@
 import { Lock, Mail, MapPin, MessageCircle, Phone } from 'lucide-react';
-import { COMPANY_INFO } from '../data/solarContent';
 import { BrandLogo } from './BrandLogo';
 
 interface FooterProps {
