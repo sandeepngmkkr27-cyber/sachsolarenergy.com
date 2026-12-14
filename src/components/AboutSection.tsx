@@ -1,5 +1,10 @@
 import { CheckCircle2, MapPin, ShieldCheck, Wrench } from 'lucide-react';
-import { COMPANY_INFO } from '../data/solarContent';
+const COMPANY_INFO = {
+  name: "Sach Solar Energy",
+  phone: "9416801584",
+  email: "sandeepngmkkr27@gmail.com",
+  address: "Kurukshetra, Haryana",
+};
 import { BrandLogo } from './BrandLogo';
 
 interface AboutSectionProps {
