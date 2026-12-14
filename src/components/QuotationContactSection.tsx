@@ -9,7 +9,12 @@ import {
   Phone,
   Send,
 } from 'lucide-react';
-import { COMPANY_INFO } from '../data/solarContent';
+const COMPANY_INFO = {
+  name: "Sach Solar Energy",
+  phone: "9416801584",
+  email: "sandeepngmkkr27@gmail.com",
+  address: "Amin Road, Kurukshetra, Haryana",
+};
 import type { QuotationPrefill } from '../types';
 
 interface QuotationContactSectionProps {
