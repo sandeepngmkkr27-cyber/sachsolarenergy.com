@@ -10,7 +10,20 @@ import {
   Sun,
   Wrench,
 } from 'lucide-react';
-import { SERVICES, type ServiceDefinition } from '../data/solarContent';
+const SERVICES = [
+  {
+    title: 'Rooftop Solar Installation',
+    description: 'Residential and commercial solar systems with net metering and subsidy support.',
+  },
+  {
+    title: 'Solar Panels & Inverters',
+    description: 'High-efficiency TOPCon, DCR, and Non-DCR modules with reliable inverters.',
+  },
+  {
+    title: 'Maintenance & Consulting',
+    description: 'Structure design, earthing, load extension, and ongoing system care.',
+  },
+];
 import type { QuotationPrefill } from '../types';
 
 interface ServicesSectionProps {
