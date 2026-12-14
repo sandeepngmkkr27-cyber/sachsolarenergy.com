@@ -1,4 +1,10 @@
-import { COMPANY_INFO, DEFAULT_LOGO_PATH } from '../data/solarContent';
+const COMPANY_INFO = {
+  name: "Sach Solar Energy",
+  phone: "9416801584",
+  email: "sachsolarenergy14@gmail.com",
+  address: "Amin Road, Kurukshetra, Haryana",
+};
+const DEFAULT_LOGO_PATH = "";
 
 interface BrandLogoProps {
   logoUrl: string | null;
