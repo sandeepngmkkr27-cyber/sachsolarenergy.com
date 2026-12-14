@@ -1,0 +1,8 @@
+{
+  "name": "SACH SOLAR ENERGY",
+  "description": "SACH SOLAR ENERGY – Complete EPS Solution. Residential, Commercial & Industrial Solar Energy Solutions in Kurukshetra, Haryana and across India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
