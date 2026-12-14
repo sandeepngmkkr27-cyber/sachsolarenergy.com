@@ -1,6 +1,12 @@
 import { ArrowRight, MessageCircle, Phone } from 'lucide-react';
-import { COMPANY_INFO, HERO_IMAGE_PATH } from '../data/solarContent';
 import { BrandLogo } from './BrandLogo';
+const COMPANY_INFO = {
+  name: 'Sach Solar Energy',
+  phone: '9416801584',
+  email: 'sachsolarenergy14@gmail.com',
+  address: 'Amin Road, Kurukshetra, Haryana',
+};
+const HERO_IMAGE_PATH = '';
 
 interface HeroSectionProps {
   logoUrl: string | null;
