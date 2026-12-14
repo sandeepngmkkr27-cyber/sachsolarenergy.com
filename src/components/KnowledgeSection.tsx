@@ -1,6 +1,19 @@
 import { useState } from 'react';
 import { BookOpen, ExternalLink, Info } from 'lucide-react';
-import { KNOWLEDGE_TOPICS } from '../data/solarContent';
+const KNOWLEDGE_TOPICS = [
+  {
+    title: 'Net Metering & Subsidy Process',
+    summary: 'How rooftop solar billing, DISCOM approvals, and subsidy steps work.',
+  },
+  {
+    title: 'TOPCon, DCR & Non-DCR Panels',
+    summary: 'Key differences in efficiency, compliance, and project suitability.',
+  },
+  {
+    title: 'Structure, Earthing & Safety',
+    summary: 'Essentials of tilt angle, shadow-free mounting, and proper earthing.',
+  },
+];
 
 export function KnowledgeSection() {
   const [activeId, setActiveId] = useState<string>(KNOWLEDGE_TOPICS[0].id);
