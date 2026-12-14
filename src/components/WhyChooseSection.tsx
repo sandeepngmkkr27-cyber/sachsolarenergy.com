@@ -6,7 +6,20 @@ import {
   Sparkles,
   Wallet,
 } from 'lucide-react';
-import { WHY_CHOOSE_US } from '../data/solarContent';
+const WHY_CHOOSE_US = [
+  {
+    title: 'Net Metering & Subsidy Expertise',
+    description: 'End-to-end support with DISCOM net metering, load extension, and subsidy paperwork.',
+  },
+  {
+    title: 'Quality Panels & Inverters',
+    description: 'Trusted TOPCon, DCR, and Non-DCR modules paired with reliable inverters.',
+  },
+  {
+    title: 'Strong Structure & Earthing',
+    description: 'Proper tilt design, shadow-free layout, full-gauge cables, and safe earthing.',
+  },
+];
 
 const PILLAR_ICONS = [Award, CheckSquare, Wallet, Sparkles, Headphones, Sliders];
 
