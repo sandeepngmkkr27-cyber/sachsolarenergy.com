@@ -1,5 +1,10 @@
 import { MessageCircle } from 'lucide-react';
-import { COMPANY_INFO } from '../data/solarContent';
+const COMPANY_INFO = {
+  name: 'Sach Solar Energy',
+  phone: '9416801584',
+  email: 'sandeepngmkkr27@gmail.com',
+  address: 'Amin Road, Kurukshetra, Haryana',
+};
 
 export function WhatsAppFloatingButton() {
   return (
