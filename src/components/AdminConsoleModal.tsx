@@ -14,7 +14,13 @@ import {
   Upload,
   X,
 } from 'lucide-react';
-import { COMPANY_INFO, DEFAULT_LOGO_PATH } from '../data/solarContent';
+const COMPANY_INFO = {
+  name: "Sach Solar Energy",
+  phone: "9416801584",
+  email: "sandeepngmkkr27@gmail.com",
+  address: "Kurukshetra, Haryana",
+};
+const DEFAULT_LOGO_PATH = "";
 import type { EnquiryItem, ProductItem, ProjectItem } from '../types';
 
 export type AdminTab = 'logo' | 'projects' | 'products' | 'enquiries';
