@@ -1,6 +1,11 @@
 import { useState } from 'react';
 import { Menu, X } from 'lucide-react';
-import { COMPANY_INFO } from '../data/solarContent';
+const COMPANY_INFO = {
+  name: "Sach Solar Energy",
+  phone: "9416801584",
+  email: "sachsolarenergy14@gmail.com",
+  address: "Amin Road, Kurukshetra, Haryana",
+};
 import { BrandLogo } from './BrandLogo';
 
 interface NavbarProps {
