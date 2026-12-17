@@ -65,8 +65,7 @@ export function ServicesSection({ onSelectService }: ServicesSectionProps) {
         </div>
 
         <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {SERVICES.map((service) => {
-      ```[span_5](start_span)[span_5](end_span)[span_6](start_span)[span_6](end_span)[span_7](start_span)[span_7](end_span)
+          {SERVICES || [].map((service) => {
             const Icon = SERVICE_ICONS[service.id] ?? Sun;
             return (
               <article
