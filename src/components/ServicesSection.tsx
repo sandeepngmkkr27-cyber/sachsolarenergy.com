@@ -10,7 +10,7 @@ import {
   Sun,
   Wrench,
 } from 'lucide-react';
-import { SERVICES, type ServiceDefinition } from '../data/solarContent';
+import { SERVICES, type ServiceDefinition } from '../solarContent';
 import type { QuotationPrefill } from '../types';
 
 interface ServicesSectionProps {
