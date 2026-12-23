@@ -10,9 +10,46 @@ import {
   Sun,
   Wrench,
 } from 'lucide-react';
-import { SERVICES, type ServiceDefinition } from '../solarContent';
 import type { QuotationPrefill } from '../types';
+interface ServiceDefinition {
+  id: string;
+  index: string;
+  category: string;
+  title: string;
+  description: string;
+  highlights: string[];
+  prefill: QuotationPrefill;
+}
 
+const SERVICES: ServiceDefinition[] = [
+  {
+    id: 'residential-solar',
+    index: '01',
+    category: 'Residential',
+    title: 'Rooftop Solar Installation',
+    description: 'Residential and commercial solar systems with net metering and subsidy support.',
+    highlights: ['Net metering', 'Subsidy guidance', 'TOPCon & DCR options'],
+    prefill: { service: 'Rooftop Solar Installation' } as QuotationPrefill,
+  },
+  {
+    id: 'solar-panels-inverters',
+    index: '02',
+    category: 'Hardware',
+    title: 'Solar Panels & Inverters',
+    description: 'High-efficiency TOPCon, DCR, and Non-DCR modules with reliable inverters.',
+    highlights: ['On-grid & hybrid', 'Warranty support', 'Load-matched sizing'],
+    prefill: { service: 'Solar Panels & Inverters' } as QuotationPrefill,
+  },
+  {
+    id: 'maintenance-consulting',
+    index: '03',
+    category: 'Care',
+    title: 'Maintenance & Consulting',
+    description: 'Structure design, earthing, load extension, and ongoing system care.',
+    highlights: ['Earthing & safety', 'Load extension', 'Periodic inspection'],
+    prefill: { service: 'Maintenance & Consulting' } as QuotationPrefill,
+  },
+];
 interface ServicesSectionProps {
   onSelectService: (prefill: QuotationPrefill) => void;
 }
